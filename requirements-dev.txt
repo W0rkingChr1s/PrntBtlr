@@ -6,4 +6,4 @@
 # it requires local/multi-user access to the machine running the test suite.
 pytest>=8.4.2,<9; python_version < "3.10"
 pytest>=9.2.0; python_version >= "3.10"
-httpx>=0.28.1
+httpx>=0.29.0
